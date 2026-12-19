@@ -1,4 +1,4 @@
-FROM docker.io/library/php:8.2-apache@sha256:1438346a49dbc8c81126814152c4d3d26ba812038049451a7ec07f176fce9962
+FROM docker.io/library/php:8.2-apache@sha256:49ff5b374def86960b6fa76171bfa3ee2aff31f89aba9945ac0b3be7361cde9d
 
 RUN dpkg-query -f '${Package}\n' -W | grep -e '-dev$' > /tmp/dev-packages.prev \
     && apt update \
